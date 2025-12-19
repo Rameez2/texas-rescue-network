@@ -1,46 +1,11 @@
+import Nav from "@/components/Nav"
 import Link from "next/link"
 
 export default function DonatePage() {
   return (
     <div className="min-h-screen bg-stone-50">
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 border-b bg-stone-50/95 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
-          <Link href="/" className="font-serif text-2xl font-bold text-amber-900">
-            Texas Rescue Network
-          </Link>
-
-          <div className="hidden items-center gap-8 md:flex">
-            <Link href="/" className="text-stone-700 hover:text-amber-900">
-              Home
-            </Link>
-            <Link href="/about" className="text-stone-700 hover:text-amber-900">
-              About Us
-            </Link>
-            <Link href="/success-stories" className="text-stone-700 hover:text-amber-900">
-              Success Stories
-            </Link>
-            <Link href="/animals" className="text-stone-700 hover:text-amber-900">
-              Animals in Need
-            </Link>
-            <Link href="/funds" className="text-stone-700 hover:text-amber-900">
-              Where Funds Go
-            </Link>
-            <Link href="/blog" className="text-stone-700 hover:text-amber-900">
-              Blog
-            </Link>
-            <Link href="/donate" className="rounded-md bg-amber-800 px-6 py-2 text-stone-50 hover:bg-amber-900">
-              Donate
-            </Link>
-          </div>
-
-          <button className="md:hidden">
-            <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-        </div>
-      </nav>
+    <Nav/>
 
       <main>
         {/* Hero Section */}
