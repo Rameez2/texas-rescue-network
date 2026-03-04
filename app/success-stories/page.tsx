@@ -2,6 +2,8 @@ import Nav from "@/components/Nav"
 import Image from "next/image"
 import Link from "next/link"
 
+
+
 export default function SuccessStoriesPage() {
   return (
     <div className="min-h-screen bg-stone-50">
@@ -26,7 +28,7 @@ export default function SuccessStoriesPage() {
             <div className="grid gap-8 md:grid-cols-2 items-center">
               <div className="relative h-96 rounded-lg overflow-hidden shadow-lg">
                 <Image
-                  src="/success-story-buddy.jpg"
+                  src="/success-stories/buddy success.jpeg"
                   alt="Buddy - Golden Retriever success story"
                   fill
                   className="object-cover"
@@ -63,7 +65,7 @@ export default function SuccessStoriesPage() {
               </div>
               <div className="relative h-96 rounded-lg overflow-hidden shadow-lg order-1 md:order-2">
                 <Image
-                  src="/success-story-whiskers.jpg"
+                  src="/success-stories/whiskers succeess.jpeg"
                   alt="Whiskers - Senior cat success story"
                   fill
                   className="object-cover"
@@ -75,7 +77,7 @@ export default function SuccessStoriesPage() {
             <div className="grid gap-8 md:grid-cols-2 items-center">
               <div className="relative h-96 rounded-lg overflow-hidden shadow-lg">
                 <Image
-                  src="/success-story-rosie.jpg"
+                  src="/success-stories/rossie success.jpeg"
                   alt="Rosie - Pit Bull success story"
                   fill
                   className="object-cover"
@@ -113,7 +115,7 @@ export default function SuccessStoriesPage() {
               </div>
               <div className="relative h-96 rounded-lg overflow-hidden shadow-lg order-1 md:order-2">
                 <Image
-                  src="/success-story-kittens.jpg"
+                  src="/success-stories/kitten trio.jpeg"
                   alt="Three kittens success story"
                   fill
                   className="object-cover"
